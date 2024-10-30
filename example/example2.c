@@ -7,7 +7,7 @@
 
 int main(void) {
   int err_code;
-  uint32_t treedepth = 5;
+  uint32_t treedepth = 25;
   struct block *root_block = create_block(treedepth);
 
   struct queries_state qs;
