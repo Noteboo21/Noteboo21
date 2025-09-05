@@ -38,7 +38,7 @@ struct block *k2tree_alloc_block(void) {
 }
 
 uint32_t *k2tree_alloc_u32array(int size) {
-  return (uint32_t *)malloc(size * sizeof(uint32_t));
+  return (uint32_t *)calloc(size, sizeof(uint32_t));
 }
 
 int k2tree_free_block(struct block *b) {
